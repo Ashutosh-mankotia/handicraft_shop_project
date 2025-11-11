@@ -9,7 +9,7 @@ const WelcomeToStore = () => {
 
       <h1 className="mt-20 font-bold">Welcome to The Bombay Store.</h1>
       <p className="my-5">Your Destination for Original Swadeshi Craftsmanship</p>
-      <p className="leading-8">
+      <p className="leading-7">
         At The Bombay Store, we pride ourselves on celebrating the rich heritage
         of India through our exquisite range of handcrafted products. With our
         new website, we bring the charm of our iconic stores right to your

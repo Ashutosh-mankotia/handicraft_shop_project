@@ -21,7 +21,7 @@ const Header = () => {
             />
           </li>
         </ul>
-        <ul className="flex justify-center items-center text-4xl text-red-100 hover:text-black font-semibold mr-30 md:justify-start">
+        <ul className="flex justify-center items-center text-4xl text-black font-semibold mr-30 md:justify-start">
           <li>THE BOMBAY STORE</li>
         </ul>
         <ul className="flex justify-end items-center gap-5 relative">
