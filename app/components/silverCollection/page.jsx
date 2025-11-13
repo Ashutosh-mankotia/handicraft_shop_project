@@ -26,9 +26,11 @@ const SilverCollection = () => {
   ];
 
   return (
-    <div className="w-11/12 mx-auto my-12 grid grid-cols-1 md:grid-cols-2 gap-10">
+    <>
+    
+    <div className="w-11/12 mx-auto my-12 grid grid-cols-1 md:grid-cols-2 gap-10 ">
       {/* Left Fixed Section */}
-      <div className="md:sticky md:top-10">
+      <div className="md:sticky md:top-10 ">
         <div className="relative rounded-2xl overflow-hidden shadow-lg">
           <img
             src="https://thebombaystore.com/cdn/shop/files/webbsite_silver.jpg?v=1760077208%201500w%201500h"
@@ -49,17 +51,17 @@ const SilverCollection = () => {
       </div>
 
       {/* Right Scrollable Product List (scrollbar hidden) */}
-      <div className="space-y-10 overflow-y-scroll h-[600px] pr-2 scrollbar-hide overflow-hidden ">
+      <div className="space-y-10 overflow-y-scroll h-[600px] pr-2 overflow-auto [scrollbar-width:none] ">
         {products.map((product, index) => (
           <div
-            key={index}
-            className="transition-all duration-300 p-4  "
+          key={index}
+            className="transition-all duration-300 p-4 "
           >
             <img
               src={product.img}
               alt={product.name}
               className="mx-auto h-[350px] object-contain rounded-3xl bg-white"
-            />
+              />
             <div className="mt-4 text-center opacity-90">
               <h3 className="text-lg font-medium text-gray-900">
                 {product.name}
@@ -71,7 +73,22 @@ const SilverCollection = () => {
           </div>
         ))}
       </div>
+
+
+
+
+
+
+
+overflow-auto [scrollbar-width:none]
+      
     </div>
+
+        </>
+
+
+
+
   );
 };
 

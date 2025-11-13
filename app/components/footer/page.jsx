@@ -17,25 +17,25 @@ const Footer = () => {
   return (
     <>
       <footer className="bg-black text-gray-300 pt-5 px-6 pb-5 ">
-        <div className="max-w-7xl mx-auto grid md:grid-cols-6 gap-5 text-[15px]">
+        <div className=" mx-auto grid  md:grid-cols-6 sm:grid-cols-1 gap-5 text-[14px] font-bold leading-4.5">
           {/* image section  */}
 
           <div className=" ">
             <img
               src="https://thebombaystore.com/cdn/shop/files/Bombay_Store_Logo_-_Vertical_90d31671-f7c7-483b-8f35-10607a58a6c7.jpg?v=1616760961"
               alt=""
-              className="w-35 mx-10"
+              className="w-full mx-10  md:w-25 pr-1 lg:pr-1  sm:pr-20"
             />
           </div>
 
           {/* 🏢 Contact Section */}
           <div className="w-55">
-            <div className="flex gap-3 items-center mb-2">
+            <div className="flex gap-3 items-center mb-2 leading-10">
               <FaPhoneAlt className="text-gray-400" />
               <span>+91-8657432320</span>
             </div>
 
-            <div className="flex gap-3 items-center mb-2">
+            <div className="flex gap-3 items-center mb-2 leading-10">
               <FaEnvelope />
               <a
                 href="mailto:orders@bombaystore.com"
@@ -50,13 +50,14 @@ const Footer = () => {
             </div>
 
             <div className="mb-2">
-              <p className="mb-1  mr-2">Store Locations & Timing</p>
-              <p className="hover:text-white ml-3">feedback@bombaystore.com</p>
+              <p className="mb-0  mr-2">Store Locations & Timing</p>
+              <p className="leading-10">For Complaints & Feedback</p>
+              <p className="hover:text-white ml-3 mt-0">feedback@bombaystore.com</p>
             </div>
           </div>
 
           {/* 🛍 Shop Section */}
-          <div className=" w-23 mx-10 text-left">
+          <div className=" w-33 mx-10 text-left">
             <h2 className=" text-white mb-3 ">Shop</h2>
             <ul className="space-y-1 ">
               <li>
@@ -199,7 +200,7 @@ const Footer = () => {
         <div>{/* try  */}</div>
       </footer>
 
-      <div className="text-center bg-gray-500  text-md border-t border-zinc-700 p-4 w-full">
+      <div className="text-center bg-neutral-600  text-sm border-t border-zinc-700 p-3 w-full">
         © {new Date().getFullYear()} The Bombay Store. All Rights Reserved.
       </div>
     </>

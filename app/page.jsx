@@ -13,6 +13,9 @@ import InfoRow from "./components/infoRow/page";
 import DropdownNavbar from "./dropdownNavbar/page";
 import ImageSlider from "./components/imageSlider/page";
 import ImageSlider2 from "./components/imageSlider2/page";
+import MovingText from "./components/movingText/page";
+import MovingText2 from "./components/movingText2/page";
+import VideoSection from "./components/videoSection/page";
 
 
 export default function Home() {
@@ -27,11 +30,14 @@ export default function Home() {
     <ImageSlider/>
     <Top_products/>
     <Category/>
-    <SilverCollection/>
+    <MovingText/>
+    <VideoSection/>
     <ProductShowcase/>
+    <MovingText2/>
+    <SilverCollection/>
     <ImageSlider2/>
     <Collection/>
-    <ImagePage/>
+    <ImagePage/>/
     <ShopByOccasion/>
     <Text/>
     <InfoRow/>

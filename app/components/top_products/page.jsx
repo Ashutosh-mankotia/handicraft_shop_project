@@ -11,7 +11,7 @@ const Top_products = () => {
         Top Trending Products
 </h1>
  
-      <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6 px-5">
+      <div className="grid grid-cols-2 sm:grid-cols-5 md:grid-cols-5 lg:grid-cols-5 gap-6 px-5">
         {topTrendingProducts.map((product, index) => (
 <div
             key={product.id || index}

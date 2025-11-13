@@ -1,50 +1,3 @@
-// "use client"
-
-// import React from "react";
-// import products from "./productShowcase";
-
-// const ProductShowcase = () => {
-//   return (
-//     <>
-//       <div className=" flex flex-wrap gap-1 ">
-//       {products.map((product, index) => (
-//         <div
-//           key={index}
-//           className={` bg-green-100 ${
-//             index % 2 !== 0 ? "md:flex-row-reverse" : ""
-//           }`}
-//         >
-//           {/* Image Section */}
-//           <div className="flex w-1/3">
-//             <img
-//               src={product.img}
-//               alt={product.name}
-//               className="rounded-2xl shadow-lg  bg-red-300 "
-//             />
-//           </div>
-
-//           {/* Text Section */}
-//           <div className=" w-1/3 h-50 md:text-left bg-green-200">
-//             <h2 className="text-2xl font-bold text-gray-800 leading-snug text-center">
-//               {product.name}
-//             </h2>
-//             <p className="text-xl font-semibold text-amber-700 text-center">{product.price}</p>
-//             <div className="text-center mt-5">
-
-//             <button className="bg-amber-500 hover:bg-amber-600 text-white px-6 py-2 rounded-3xl transition">
-//               Shop Now 
-//             </button>
-//             </div>
-//           </div>
-//         // </div>
-//       ))}
-//     </div>
-//     </>
-//   );
-// };
-
-// export default ProductShowcase;
-
 "use client";
 
 import React from "react";
@@ -57,7 +10,7 @@ const ProductShowcase = () => {
         {products.map((product, index) => (
           <div
             key={index}
-            className="w-full md:w-[48%] bg-green-100 rounded-2xl shadow-md overflow-hidden"
+            className="w-full md:w-[48%] bg-green-100 rounded-2xl shadow-md overflow-hidden flex flex-col sm:h-[420px]" // ✅ equal height on small screens
           >
             {/* For odd/even index arrangement */}
             {index % 2 === 0 ? (
@@ -72,7 +25,7 @@ const ProductShowcase = () => {
                 </div>
 
                 {/* Text below */}
-                <div className="w-full bg-green-200 p-6 flex flex-col justify-center items-center rounded-b-2xl ">
+                <div className="w-full bg-green-200 p-6 flex flex-col justify-center items-center rounded-b-2xl flex-grow">
                   <h2 className="text-sm font-bold text-gray-800 mb-2 text-center">
                     {product.name}
                   </h2>
@@ -87,7 +40,7 @@ const ProductShowcase = () => {
             ) : (
               <>
                 {/* Text on top */}
-                <div className="w-full bg-green-200 p-6 flex flex-col justify-center items-center rounded-t-2xl">
+                <div className="w-full bg-green-200 p-6 flex flex-col justify-center items-center rounded-t-2xl flex-grow">
                   <h2 className="text-sm font-bold text-gray-800 mb-2 text-center">
                     {product.name}
                   </h2>
